@@ -71,6 +71,6 @@ LibraryApp/
 └── LibraryApp.slnx
 ```
 
-## Documentation and screenshots
+## Documentation
 
-Place your report, user guide, diagrams, and presentation in `docs/`. Add genuine screenshots of the running application to `screenshots/` and embed them here when available.
+[View full project documentation (Bulgarian, PDF)](docs/LibraryApp-BG.pdf)
